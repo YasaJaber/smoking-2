@@ -1,6 +1,6 @@
-# New Place POS
+# Tobacco Shop POS (v2)
 
-A point-of-sale and cashier app for a new shop, built with Expo and React Native. It runs on Android, iOS and web and stores data locally with SQLite.
+A point-of-sale and cashier app for a tobacco shop, built with Expo and React Native. It runs on Android, iOS and web and stores data locally with SQLite.
 
 ## Tech stack
 - Expo 54, React Native 0.81, TypeScript
